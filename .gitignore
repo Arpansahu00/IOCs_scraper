@@ -1,0 +1,7 @@
+__pycache__/
+*.log
+*.json
+*.xlsx
+*.txt
+outputs/
+venv/
